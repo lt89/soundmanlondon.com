@@ -11,9 +11,159 @@
    "Based in London, UK - Working Worldwide"
   ],
   "work_intro": "15 years of experience recording on a variety of projects.",
-  "slideshow_ms": 1000
+  "slideshow_ms": 800
  },
  "frames": [
+  {
+   "image": "images/frames/26-lewis-hamilton.jpg",
+   "name": "Lewis Hamilton",
+   "client": "Esquire"
+  },
+  {
+   "image": "images/frames/19-mariah-carey.jpg",
+   "name": "Mariah Carey",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/24-tom-holland.jpg",
+   "name": "Tom Holland",
+   "client": "Esquire"
+  },
+  {
+   "image": "images/frames/22-hailey-bieber.jpg",
+   "name": "Hailey Bieber",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/29-keir-starmer.jpg",
+   "name": "Keir Starmer",
+   "client": "Good Housekeeping"
+  },
+  {
+   "image": "images/frames/14-shania-twain.jpg",
+   "name": "Shania Twain",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/16-jodie-foster.jpg",
+   "name": "Jodie Foster",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/05-anya-taylor-joy.jpg",
+   "name": "Anya Taylor-Joy",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/25-jacob-elordi.jpg",
+   "name": "Jacob Elordi",
+   "client": "Esquire"
+  },
+  {
+   "image": "images/frames/03-paul-mescal.jpg",
+   "name": "Paul Mescal",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/21-saoirse-ronan.jpg",
+   "name": "Saoirse Ronan",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/32-lewis-capaldi.jpg",
+   "name": "Lewis Capaldi",
+   "client": "Netflix"
+  },
+  {
+   "image": "images/frames/10-helena-bonham-carter.jpg",
+   "name": "Helena Bonham Carter",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/20-sienna-miller.jpg",
+   "name": "Sienna Miller",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/04-andrew-scott.jpg",
+   "name": "Andrew Scott",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/12-claire-foy.jpg",
+   "name": "Claire Foy",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/07-raye.jpg",
+   "name": "Raye",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/18-bryce-dallas-howard.jpg",
+   "name": "Bryce Dallas Howard",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/08-gemma-chan.jpg",
+   "name": "Gemma Chan",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/23-vanessa-kirby.jpg",
+   "name": "Vanessa Kirby",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/15-simone-ashley.jpg",
+   "name": "Simone Ashley",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/13-philippine-leroy-beaulieu.jpg",
+   "name": "Philippine Leroy-Beaulieu",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/09-mia-mckenna-bruce.jpg",
+   "name": "Mia McKenna-Bruce",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/27-ashley-walters.jpg",
+   "name": "Ashley Walters",
+   "client": "Men’s Health"
+  },
+  {
+   "image": "images/frames/06-bella-maclean.jpg",
+   "name": "Bella Maclean",
+   "client": "Elle"
+  },
+  {
+   "image": "images/frames/28-spencer-matthews.jpg",
+   "name": "Spencer Matthews",
+   "client": "Men’s Health"
+  },
+  {
+   "image": "images/frames/17-kali-reis.jpg",
+   "name": "Kali Reis",
+   "client": "Harper’s Bazaar"
+  },
+  {
+   "image": "images/frames/31-the-eagle-huntress.jpg",
+   "name": "The Eagle Huntress",
+   "client": "Amazon / Sony Pictures Classics"
+  },
+  {
+   "image": "images/frames/30-8-bar-the-evolution-of-grime.jpg",
+   "name": "8 Bar: The Evolution of Grime",
+   "client": "Apple TV / BBC Four"
+  },
+  {
+   "image": "images/frames/33-airbnb-experiences.jpg",
+   "name": "Airbnb Experiences",
+   "client": "Airbnb"
+  },
   {
    "image": "images/frames/01-grace-julia-clarke.jpg",
    "name": "Grace Julia Clarke",
@@ -25,159 +175,9 @@
    "client": "Bicester Village × Elle"
   },
   {
-   "image": "images/frames/03-paul-mescal.jpg",
-   "name": "Paul Mescal",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/04-andrew-scott.jpg",
-   "name": "Andrew Scott",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/05-anya-taylor-joy.jpg",
-   "name": "Anya Taylor-Joy",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/06-bella-maclean.jpg",
-   "name": "Bella Maclean",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/07-raye.jpg",
-   "name": "Raye",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/08-gemma-chan.jpg",
-   "name": "Gemma Chan",
-   "client": "Elle"
-  },
-  {
-   "image": "images/frames/09-mia-mckenna-bruce.jpg",
-   "name": "Mia McKenna-Bruce",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/10-helena-bonham-carter.jpg",
-   "name": "Helena Bonham Carter",
-   "client": "Harper’s Bazaar"
-  },
-  {
    "image": "images/frames/11-sergio-momo.jpg",
    "name": "Sergio Momo",
    "client": "Xerjoff × Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/12-claire-foy.jpg",
-   "name": "Claire Foy",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/13-philippine-leroy-beaulieu.jpg",
-   "name": "Philippine Leroy-Beaulieu",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/14-shania-twain.jpg",
-   "name": "Shania Twain",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/15-simone-ashley.jpg",
-   "name": "Simone Ashley",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/16-jodie-foster.jpg",
-   "name": "Jodie Foster",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/17-kali-reis.jpg",
-   "name": "Kali Reis",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/18-bryce-dallas-howard.jpg",
-   "name": "Bryce Dallas Howard",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/19-mariah-carey.jpg",
-   "name": "Mariah Carey",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/20-sienna-miller.jpg",
-   "name": "Sienna Miller",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/21-saoirse-ronan.jpg",
-   "name": "Saoirse Ronan",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/22-hailey-bieber.jpg",
-   "name": "Hailey Bieber",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/23-vanessa-kirby.jpg",
-   "name": "Vanessa Kirby",
-   "client": "Harper’s Bazaar"
-  },
-  {
-   "image": "images/frames/24-tom-holland.jpg",
-   "name": "Tom Holland",
-   "client": "Esquire"
-  },
-  {
-   "image": "images/frames/25-jacob-elordi.jpg",
-   "name": "Jacob Elordi",
-   "client": "Esquire"
-  },
-  {
-   "image": "images/frames/26-lewis-hamilton.jpg",
-   "name": "Lewis Hamilton",
-   "client": "Esquire"
-  },
-  {
-   "image": "images/frames/27-ashley-walters.jpg",
-   "name": "Ashley Walters",
-   "client": "Men’s Health"
-  },
-  {
-   "image": "images/frames/28-spencer-matthews.jpg",
-   "name": "Spencer Matthews",
-   "client": "Men’s Health"
-  },
-  {
-   "image": "images/frames/29-keir-starmer.jpg",
-   "name": "Keir Starmer",
-   "client": "Good Housekeeping"
-  },
-  {
-   "image": "images/frames/30-8-bar-the-evolution-of-grime.jpg",
-   "name": "8 Bar: The Evolution of Grime",
-   "client": "Apple TV / BBC Four"
-  },
-  {
-   "image": "images/frames/31-the-eagle-huntress.jpg",
-   "name": "The Eagle Huntress",
-   "client": "Amazon / Sony Pictures Classics"
-  },
-  {
-   "image": "images/frames/32-lewis-capaldi.jpg",
-   "name": "Lewis Capaldi",
-   "client": "Netflix"
-  },
-  {
-   "image": "images/frames/33-airbnb-experiences.jpg",
-   "name": "Airbnb Experiences",
-   "client": "Airbnb"
   }
  ],
  "projects": [
