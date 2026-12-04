@@ -653,6 +653,17 @@
    "client": "Kyra",
    "prod": "Kyra",
    "director": "Kaio Grizelle"
+  },
+  {
+   "title": "Trainspotting with Francis Bourgeois",
+   "talent": "Francis Bourgeois",
+   "url": "https://www.youtube.com/watch?v=_wRqHk49d5A",
+   "platform": "YouTube",
+   "type": "Reality",
+   "year": 2022,
+   "client": "Channel 4",
+   "prod": "Untold Studios",
+   "director": "Tom Reader"
   }
  ],
  "sections": [
@@ -685,6 +696,11 @@
    "type": "Drama",
    "client": "Amazon",
    "heading": "Amazon"
+  },
+  {
+   "type": "Reality",
+   "client": "Channel 4",
+   "heading": "Channel 4"
   },
   {
    "type": "Reality",
