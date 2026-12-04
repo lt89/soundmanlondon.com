@@ -664,6 +664,17 @@
    "client": "Channel 4",
    "prod": "Untold Studios",
    "director": "Tom Reader"
+  },
+  {
+   "title": "Chicken Shop Date on Tour",
+   "talent": "Amelia Dimoldenberg",
+   "url": "https://www.youtube.com/watch?v=uZeFn6hb92g",
+   "platform": "YouTube",
+   "type": "Commercial / branded",
+   "year": 2019,
+   "client": "Voxi",
+   "prod": "YMU Group",
+   "director": "Samona Olanipekun"
   }
  ],
  "sections": [
@@ -726,6 +737,11 @@
    "type": "Branded",
    "client": "International Paralympic Committee",
    "heading": "International Paralympic Committee"
+  },
+  {
+   "type": "Branded",
+   "client": "Voxi",
+   "heading": "Voxi"
   },
   {
    "type": "Branded",
