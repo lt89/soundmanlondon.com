@@ -598,6 +598,61 @@
    "client": "Airbnb",
    "prod": "Virtue / Vice",
    "director": "Liam Saint-Pierre"
+  },
+  {
+   "title": "Top Baller Nations Cup: Series 1",
+   "talent": "Various",
+   "url": "https://tubitv.com/series/300023826/top-baller-nations-cup",
+   "platform": "Tubi",
+   "type": "Reality",
+   "year": 2026,
+   "client": "Tubi",
+   "prod": "Top Baller",
+   "director": "Jack Chute"
+  },
+  {
+   "title": "PAQ",
+   "talent": "Various",
+   "url": "https://www.youtube.com/watch?v=0GwK9lVjakg",
+   "platform": "YouTube",
+   "type": "Reality",
+   "year": 2017,
+   "client": "Kyra",
+   "prod": "Kyra",
+   "director": "James Cadwallader"
+  },
+  {
+   "title": "NAYVA",
+   "talent": "Various",
+   "url": "https://www.youtube.com/watch?v=j0C4QrUoIiI",
+   "platform": "YouTube",
+   "type": "Reality",
+   "year": 2017,
+   "client": "Kyra",
+   "prod": "Kyra",
+   "director": "Iona Goulder"
+  },
+  {
+   "title": "Greatness",
+   "talent": "Various",
+   "url": "https://www.youtube.com/watch?v=UFzoPo99ATo&t=1201s",
+   "platform": "YouTube",
+   "type": "Reality",
+   "year": 2018,
+   "client": "Kyra",
+   "prod": "Kyra",
+   "director": "James Cadwallader"
+  },
+  {
+   "title": "Bad Canteen",
+   "talent": "Various",
+   "url": "https://www.youtube.com/watch?v=J80Qe8XBABA",
+   "platform": "YouTube",
+   "type": "Reality",
+   "year": 2018,
+   "client": "Kyra",
+   "prod": "Kyra",
+   "director": "Kaio Grizelle"
   }
  ],
  "sections": [
@@ -630,6 +685,16 @@
    "type": "Drama",
    "client": "Amazon",
    "heading": "Amazon"
+  },
+  {
+   "type": "Reality",
+   "client": "Tubi",
+   "heading": "Tubi"
+  },
+  {
+   "type": "Reality",
+   "client": "Kyra",
+   "heading": "Kyra"
   },
   {
    "type": "Branded",
